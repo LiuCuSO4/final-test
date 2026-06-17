@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="include">
+      <UniqueIdentifier>{4ec78437-e077-4596-9446-d6e18d83455d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="data">
+      <UniqueIdentifier>{33b51d12-13ed-42e0-a283-a43998dbe613}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="output">
+      <UniqueIdentifier>{a9915ebe-e1fc-4bcc-bd89-597c0ef3cb3b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{5023d096-9513-428d-947a-2938ff650a0e}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="kmeans.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="preprocessing.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="data_io.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="evaluation.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="report.h">
+      <Filter>include</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="data_io.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="evaluation.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="kmeans.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="main.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="preprocessing.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="report.c">
+      <Filter>src</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="health_data.csv">
+      <Filter>data</Filter>
+    </None>
+  </ItemGroup>
+</Project>
